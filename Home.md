@@ -8,10 +8,26 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 
 1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
-## Maltego Transform Set
+## Maltego Configuration
+The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-haveibeenpwned.mtz).
+
+### Maltego Transform Seed
+The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned).
+
+This Seed is shared with other Maltego CE end users.
+
+### Maltego Transforms
+All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
+
+1. From "_Alias_" `maltego.Alias` To [`Breaches for Account`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
+1. From "_Domain_" `maltego.Domain` To [`Breached`](https://haveibeenpwned.com/API/v2#SingleBreach)
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes`](https://haveibeenpwned.com/API/v2#PastesForAccount)
+
+### Maltego Transform Set
 The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set.  This Transform Set allows concurrent execution of the `Breached Account` and `Pastes` Maltego Transforms.
 
-## Maltego Machines
+### Maltego Machines
 There are two Maltego Machines labelled `Breached` and their difference is their Input Maltego Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress`.
   
 # Recommended Workflow
@@ -19,4 +35,4 @@ There are two Maltego Machines labelled `Breached` and their difference is their
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached` Maltego Transform Set.
 1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the `Breaches` Maltego Transform.
 
-The `Breached` Maltego Machines follow the above. 
+The `Breached` Maltego Machines adhere to the above. 
