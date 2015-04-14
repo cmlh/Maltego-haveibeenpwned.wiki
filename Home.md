@@ -25,14 +25,14 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes`](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
 ### Maltego Transform Set
-The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set.  This Transform Set allows concurrent execution of the `Breached Account` and `Pastes` Maltego Transforms.
+The Maltego Transforms for haveibeenpwned belong to the `haveibeenpwned` Transform Set.  This Transform Set allows concurrent execution of the `Breached [E-mail] Account` and `Pastes` Maltego Transforms.
 
 ### Maltego Machines
-There are two Maltego Machines labelled `Breached` and their difference is their Input Maltego Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress`.
+There are two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress`.
   
 # Recommended Workflow
 1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Account` Maltego Transform.
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached` Maltego Transform Set.
 1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the `Breaches` Maltego Transform.
 
-The `Breached` Maltego Machines adhere to the above. 
+The `haveibeenpwned` Maltego Machines adhere to the above. 
