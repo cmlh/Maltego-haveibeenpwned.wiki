@@ -6,9 +6,9 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 
 1. [A single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
 
-1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount)
+1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
-## Maltego Configuration
+## Maltego Configuration File for Kali Linux, "Chrome" and "Tungsten" Releases.
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-haveibeenpwned.mtz).
 
 ### Maltego Transform Seed
@@ -21,7 +21,6 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 
 1. From "_Alias_" `maltego.Alias` To [`Breaches for Account`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
-1. From "_Alias_" `maltego.EmailAddress` To [`Breaches for Account`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_Domain_" `maltego.Domain` To [`Breached`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes`](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
