@@ -8,7 +8,7 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 
 1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
-## Maltego Configuration File.
+## Maltego Configuration File
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-haveibeenpwned.mtz).
 
 ### Maltego Transform Seed
