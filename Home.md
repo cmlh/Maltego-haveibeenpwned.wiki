@@ -30,7 +30,7 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 [`haveibeenpwned Pwned Websites`](https://haveibeenpwned.com/PwnedWebsites) are inserted into each "_Domain_" entity.
 
 ### Maltego Transform Set
-The Maltego Transforms for haveibeenpwned belong to the `haveibeenpwned` Transform Set.  This Transform Set allows concurrent execution of the `Breached [E-mail] Account` and `Pastes` Maltego Transforms.
+The Maltego Transforms for haveibeenpwned belong to the `haveibeenpwned` Transform Set which features concurrent execution of the `Breached [E-mail] Account` and `Pastes` Maltego Transforms.
 
 ### Maltego Machines
 There are two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress`.
@@ -40,4 +40,4 @@ There are two Maltego Machines labelled `haveibeenpwned` and the difference is t
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached` Maltego Transform Set.
 1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the `Breaches` Maltego Transform.
 
-The `haveibeenpwned` Maltego Machines adhere to the above. 
+The `haveibeenpwned` Maltego Machines follow this approach. 
