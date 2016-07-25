@@ -14,8 +14,6 @@ The Maltego Configuration File is available on GitHub as [`Maltego-Configuration
 ### Maltego Transform Seed
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned).
 
-This Seed is shared with other Maltego CE end users.
-
 ### Maltego Transforms
 All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
