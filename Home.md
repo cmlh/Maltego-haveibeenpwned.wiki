@@ -1,4 +1,4 @@
-# Maltego Transform
+# Maltego Integration
 ## Supported haveibeenpwned APIv2 Endpoints
 All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and includes the following:
 
