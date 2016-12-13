@@ -6,7 +6,7 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 
 1. [A single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
 
-1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount).
+1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
 ### Rate Limit
 
@@ -14,7 +14,7 @@ The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the followin
 
 1. [All breaches for an account i.e. e-mail and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 
-1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount)
+1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
 ### License
 
@@ -38,6 +38,20 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_Domain_" `maltego.Domain` To [`Breached`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes`](https://haveibeenpwned.com/API/v2#PastesForAccount)
+
+#### Maltego User Interface (UI) Messages
+
+##### All Maltego Transforms
+
+_"@haveibeenpwned is licensed under Creative Commons Attribution 4.0 International"_
+
+##### "All breaches for an account" Maltego Transform
+
+"_[Int] breached accounts added to haveibeenpwned for [String]"_
+
+##### "All pastes for an e-mail address" Maltego Transform
+
+_"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 
 #### Maltego Entity Display Information
 [`haveibeenpwned Deep Links`](https://haveibeenpwned.com/FAQs) are inserted into each "_E-mail Address_" and "_Alias_" entity.
