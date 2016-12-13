@@ -9,7 +9,7 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
 ## Maltego Transform Hub
-The haveibeenpwned Maltego integration can be installed with the Maltego Transform Hub but dragging the mouse and then clicking install over the following:
+The haveibeenpwned Maltego integration can be installed with the Maltego Transform Hub by dragging the mouse and then clicking install over the following:
 
 ![m4 Transform Hub](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Transform_Hub-Select-Install.png) 
 
