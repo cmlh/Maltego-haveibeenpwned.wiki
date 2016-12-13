@@ -8,16 +8,28 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 
 1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
+### Rate Limit
+
+The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the following of haveibeenpwned APIv2 endpoints are supported:
+
+1. [All breaches for an account i.e. e-mail and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount)
+
+1. [All pastes for an e-mail](https://haveibeenpwned.com/API/v2#PastesForAccount)
+
+### License
+
+The [Creative Commons Attribution 4.0 International License of haveibeenpwned](https://haveibeenpwned.com/API/v2#License) is supported.
+
 ## Maltego Transform Hub
-The haveibeenpwned Maltego integration can be installed with the Maltego Transform Hub by dragging the mouse and then clicking install over the following:
+The haveibeenpwned Maltego integration can be installed with the Maltego Transform Hub by dragging the mouse over and then clicking the _"Install"_ button as per the following screenshot of the Maltego Client User Interface (UI):
 
 ![m4 Transform Hub](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Transform_Hub-Select-Install.png) 
 
 ## Maltego Configuration File
-The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-haveibeenpwned.mtz).
+The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-haveibeenpwned.mtz)
 
 ### Maltego Transform Seed
-The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned).
+The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned)
 
 ### Maltego Transforms
 All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
@@ -31,6 +43,8 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 [`haveibeenpwned Deep Links`](https://haveibeenpwned.com/FAQs) are inserted into each "_E-mail Address_" and "_Alias_" entity.
 
 [`haveibeenpwned Pwned Websites`](https://haveibeenpwned.com/PwnedWebsites) are inserted into each "_Domain_" entity.
+
+[`haveibeenpwned Creative Commons Attribution 4.0 International License`](https://haveibeenpwned.com/API/v2#License) is inserted to each returned Maltego Entity.
 
 ### Maltego Transform Set
 The Maltego Transforms for haveibeenpwned belong to the `haveibeenpwned` Transform Set which features concurrent execution of the `Breached [E-mail] Account` and `Pastes` Maltego Transforms.
