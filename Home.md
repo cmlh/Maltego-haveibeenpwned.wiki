@@ -16,6 +16,8 @@ The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the followin
 
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
+There is **no** rate limit to the [single breached site](https://haveibeenpwned.com/API/v2#SingleBreach) API endpoint. 
+
 ### License
 
 The [Creative Commons Attribution 4.0 International License of haveibeenpwned](https://haveibeenpwned.com/API/v2#License) is supported.
