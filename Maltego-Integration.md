@@ -1,6 +1,6 @@
 # Maltego Integration
 ## Supported haveibeenpwned APIv2 Endpoints
-All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and includes the following:
+All haveibeenpwned APIv2 endpoints are supported that integrate with [Maltego] entities and includes the following:
 
 1. [All breaches for an account i.e. e-mail and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 
@@ -22,12 +22,18 @@ There is **no** rate limit to the [single breached site](https://haveibeenpwned.
 
 The [Creative Commons Attribution 4.0 International License of haveibeenpwned](https://haveibeenpwned.com/API/v2#License) is supported.
 
-## Maltego Transform Hub
+## Installation
+
+End users with Maltego clients prior to the [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html), i.e. v3.3 "Radium", v3.4 "Tungsten" and v.3.5 "Carbon",  will need to import the Maltego Configuration File.
+
+Otherwise, the Maltego Tranform Hub is the preferred installation method for end users with Maltego clients from [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html) and onwards, i.e. v4 "m4", "Classic" and "XL". 
+
+### Maltego Transform Hub
 The haveibeenpwned Maltego integration can be installed with the Maltego Transform Hub by dragging the mouse over and then clicking the _"Install"_ button as per the following screenshot of the Maltego Client User Interface (UI):
 
 ![m4 Transform Hub](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Transform_Hub-Select-Install.png) 
 
-## Maltego Configuration File
+### Maltego Configuration File
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-haveibeenpwned.mtz)
 
 ### Maltego Transform Seed
