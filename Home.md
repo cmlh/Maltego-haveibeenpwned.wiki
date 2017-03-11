@@ -75,6 +75,10 @@ The Maltego Transforms for haveibeenpwned belong to the `haveibeenpwned` Transfo
 
 ### Maltego Machines
 There are two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress`.
+
+![Start a Maltego Machine](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Start_a_Machine.png)
+
+![Maltego Machines Menu](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Machines.png)
   
 # Recommended Workflow
 1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Account` Maltego Transform.
