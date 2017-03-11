@@ -36,6 +36,8 @@ The haveibeenpwned Maltego integration can be installed with the Maltego Transfo
 ### Maltego Configuration File
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-haveibeenpwned.mtz)
 
+## Maltego Configuration
+
 ### Maltego Transform Seed
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned)
 
