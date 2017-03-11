@@ -81,4 +81,4 @@ There are two Maltego Machines labelled `haveibeenpwned` and the difference is t
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached` Maltego Transform Set.
 1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the `Breaches` Maltego Transform.
 
-The `haveibeenpwned` Maltego Machines follow this approach. 
+The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach. 
