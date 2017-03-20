@@ -5,7 +5,7 @@
 
 The [single API v1 Endpoint](https://haveibeenpwned.com/API/v1) is supported.
 
-It is expected that the [API v1 Endpoint](https://haveibeenpwned.com/API/v1) will be deprecated sometime in the future for the more recent [API v2](https://haveibeenpwned.com/API/v2).
+It is expected that the [API v1](https://haveibeenpwned.com/API/v1) will be deprecated sometime in the future for the more recent [API v2](https://haveibeenpwned.com/API/v2).
 
 ### APIv2
 
