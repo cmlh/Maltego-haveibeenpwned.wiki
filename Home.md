@@ -17,7 +17,7 @@ All haveibeenpwned APIv2 endpoints are supported that integrate with [Maltego] e
 
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
-### Rate Limit
+#### Rate Limit
 
 The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the following of haveibeenpwned APIv2 endpoints are supported:
 
