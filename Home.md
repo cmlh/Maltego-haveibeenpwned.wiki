@@ -3,7 +3,7 @@
 
 ### APIv1
 
-The [single API v1 Endpoint](https://haveibeenpwned.com/API/v1) is supported.
+The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is supported.
 
 It is expected that the [API v1](https://haveibeenpwned.com/API/v1) will be deprecated sometime in the future for the more recent [API v2](https://haveibeenpwned.com/API/v2).
 
@@ -25,7 +25,7 @@ The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the followin
 
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
-There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) and [v1](https://haveibeenpwned.com/API/v1) API endpoint. 
+There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) and [v1](https://haveibeenpwned.com/API/v1) API endpoints. 
 
 ### License
 
