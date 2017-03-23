@@ -95,7 +95,7 @@ There are two Maltego Machines labelled `haveibeenpwned` and the difference is t
 ![Maltego Machines Menu](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Machines.png)
   
 # Recommended Workflow
-
+The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach.
 ## API v1
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.
 2. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Getting a single breached site v2` Maltego Transform.
@@ -104,6 +104,4 @@ There are two Maltego Machines labelled `haveibeenpwned` and the difference is t
 1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Account v2` Maltego Transform.
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v2` Maltego Transform.
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Pastes v2` Maltego Transform.
-1. Select "_Domain_" `maltego.Domain` Maltego Entities and execute the `Getting all breached sites in the system` Maltego Transform.
-
-The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach. 
+1. Select "_Domain_" `maltego.Domain` Maltego Entities and execute the `Getting all breached sites in the system` Maltego Transform. 
