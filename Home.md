@@ -15,6 +15,8 @@ All haveibeenpwned APIv2 endpoints are supported that integrate with [Maltego] e
 
 1. [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches)
 
+1. [Getting a single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
+
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
 #### Rate Limit
@@ -56,8 +58,10 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
 1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
-1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
+1. From "_Phrase_" `maltego.Phrase` [Getting a single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
+1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
+
 
 #### Maltego User Interface (UI) Messages
 
