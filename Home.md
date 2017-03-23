@@ -59,7 +59,7 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
-1. From "_Phrase_" `maltego.Phrase` [Getting a single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
+1. From "_Phrase_" `maltego.Phrase` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
 
 
@@ -95,6 +95,12 @@ There are two Maltego Machines labelled `haveibeenpwned` and the difference is t
 ![Maltego Machines Menu](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Machines.png)
   
 # Recommended Workflow
+
+## API v1
+1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.
+2. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Getting a single breached site v2` Maltego Transform.
+
+## API v2
 1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Account v2` Maltego Transform.
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v2` Maltego Transform.
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Pastes v2` Maltego Transform.
