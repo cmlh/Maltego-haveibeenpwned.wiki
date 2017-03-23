@@ -1,5 +1,5 @@
 # Maltego Integration
-## Supported haveibeenpwned API Endpoints
+## Supported "Have I been pwned?" API Endpoints
 
 ### APIv1
 
