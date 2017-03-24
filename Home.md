@@ -62,28 +62,6 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. From "_Phrase_" `maltego.Phrase` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
 
-
-#### Maltego User Interface (UI) Messages
-
-##### All Maltego Transforms
-
-_"@haveibeenpwned is licensed under Creative Commons Attribution 4.0 International"_
-
-##### "All breaches for an account" Maltego Transform
-
-"_[Int] breached accounts added to haveibeenpwned for [String]"_
-
-##### "All pastes for an e-mail address" Maltego Transform
-
-_"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
-
-#### Maltego Entity Display Information
-[`haveibeenpwned Deep Links`](https://haveibeenpwned.com/FAQs) are inserted into each "_E-mail Address_" and "_Alias_" entity.
-
-[`haveibeenpwned Pwned Websites`](https://haveibeenpwned.com/PwnedWebsites) are inserted into each "_Domain_" entity.
-
-[`haveibeenpwned Creative Commons Attribution 4.0 International License`](https://haveibeenpwned.com/API/v2#License) is inserted to each returned Maltego Entity.
-
 ### Maltego Transform Set
 The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Breached [E-mail] Account` and `Pastes` Maltego Transforms.
 
@@ -93,6 +71,47 @@ There are two Maltego Machines labelled `haveibeenpwned` and the difference is t
 ![Start a Maltego Machine](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Start_a_Machine.png)
 
 ![Maltego Machines Menu](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Machines.png)
+
+### Maltego User Interface (UI) Messages
+
+#### All Maltego Transforms
+
+_"@haveibeenpwned is licensed under Creative Commons Attribution 4.0 International"_
+
+#### "All breaches for an account" Maltego Transform
+
+"_[Int] breached accounts added to haveibeenpwned for [String]"_
+
+#### "All pastes for an e-mail address" Maltego Transform
+
+_"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
+
+### Maltego Entity Display Information
+[`haveibeenpwned Deep Links`](https://haveibeenpwned.com/FAQs) are inserted into each "_E-mail Address_" and "_Alias_" entity.
+
+[`haveibeenpwned Pwned Websites`](https://haveibeenpwned.com/PwnedWebsites) are inserted into each "_Domain_" entity.
+
+[`haveibeenpwned Creative Commons Attribution 4.0 International License`](https://haveibeenpwned.com/API/v2#License) is inserted to each returned Maltego Entity.
+
+### Maltego Entity Bookmark
+
+#### Errors
+* Red - Exceeded Rate Limit of API
+* Red - No `User-Agent` Request Header specified
+* Red - E-mail address not RFC 822 conformant
+* Red - Unicode Encoding Error
+
+#### "Have I been pwned?"
+* Red - Verified breach
+* Yellow - Unverified breach
+* Green - No breach recorded
+* Green - E-mail address not found in pastes
+
+##### Proposed
+* Red - Retired breach
+* Red - Sensitive breach
+* Orange - Spam list
+* Yellow - Fabricated breach
   
 # Recommended Workflow
 The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach.
