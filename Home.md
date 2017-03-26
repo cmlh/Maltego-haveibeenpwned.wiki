@@ -102,7 +102,7 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 * Red - Unicode Encoding Error
 
 #### "Have I been pwned?"
-* Red - Verified breach
+* ~~Orange~~ Purple - Verified breach
 * Yellow - Unverified breach
 * Green - No breach recorded
 * Green - E-mail address not found in pastes
@@ -110,7 +110,7 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 ##### Proposed
 * Red - Retired breach
 * Red - Sensitive breach
-* Orange - Spam list
+* ~~Orange~~ Purple - Spam list
 * Yellow - Fabricated breach
   
 # Recommended Workflow
