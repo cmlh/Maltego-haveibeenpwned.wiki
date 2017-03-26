@@ -124,3 +124,4 @@ The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibee
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v2` Maltego Transform.
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Pastes v2` Maltego Transform.
 1. Select "_Domain_" `maltego.Domain` Maltego Entities and execute the `Getting all breached sites in the system` Maltego Transform. 
+1. Select ~~Orange~~ Purple, Yellow and Green Bookmarks.
