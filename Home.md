@@ -32,7 +32,7 @@ There is **no** rate limit to the [Getting all breached sites in the system](htt
 
 ## HTTP Status Code 
 ### APIv1
-~~The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCodes) of APIv1 are supported:~~
+~~The following HTTP Status Codes of [APIv1](https://haveibeenpwned.com/API/v1) are supported:~~
 - ~~`400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.~~
 - ~~`404 "Not Found"` i.e. the e-mail address has not been breached.~~
 ### APIv2
