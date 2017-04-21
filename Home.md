@@ -3,7 +3,7 @@
 
 ### APIv1
 
-The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is supported.
+~~The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is supported.~~
 
 It is expected that the [API v1](https://haveibeenpwned.com/API/v1) will be deprecated sometime in the future for the more recent [API v2](https://haveibeenpwned.com/API/v2).
 
@@ -116,8 +116,8 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 # Recommended Workflow
 The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach.
 ## API v1
-1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.
-2. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Getting a single breached site v2` Maltego Transform.
+1. ~~Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.~~
+2. ~~Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Getting a single breached site v2` Maltego Transform.~~
 
 ## API v2
 1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Account v2` Maltego Transform.
