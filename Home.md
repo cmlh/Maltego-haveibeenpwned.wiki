@@ -96,13 +96,13 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 ### Maltego Entity Bookmark
 
 #### Errors
-* Red - Exceeded Rate Limit of API
-* Red - No `User-Agent` Request Header specified
-* Red - E-mail address not RFC 822 conformant
-* Red - Unicode Encoding Error
+* ~~Orange~~ Purple - Exceeded Rate Limit of API
+* ~~Orange~~ Purple - No `User-Agent` Request Header specified
+* ~~Orange~~ Purple - E-mail address not RFC 822 conformant
+* ~~Orange~~ Purple - Unicode Encoding Error
 
 #### "Have I been pwned?"
-* ~~Orange~~ Purple - Verified breach
+* Red - Verified breach
 * Yellow - Unverified breach
 * Green - No breach recorded
 * Green - E-mail address not found in pastes
@@ -110,7 +110,7 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 ##### Proposed
 * Red - Retired breach
 * Red - Sensitive breach
-* ~~Orange~~ Purple - Spam list
+* Yellow - Spam list
 * Yellow - Fabricated breach
   
 # Recommended Workflow
@@ -124,4 +124,4 @@ The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibee
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v2` Maltego Transform.
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Pastes v2` Maltego Transform.
 1. Select "_Domain_" `maltego.Domain` Maltego Entities and execute the `Getting all breached sites in the system` Maltego Transform. 
-1. Select ~~Orange~~ Purple, Yellow and Green Bookmarks.
+1. Select The red, Yellow and Green Bookmarks.
