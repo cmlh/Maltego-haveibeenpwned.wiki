@@ -70,11 +70,11 @@ The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/s
 ### Maltego Transforms
 All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
+1. ~~From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)~~
 1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
-1. From "_Phrase_" `maltego.Phrase` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
+1. ~~From "_Phrase_" `maltego.Phrase` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)~~
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
 
 ### Maltego Transform Set
