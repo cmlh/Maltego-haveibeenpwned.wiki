@@ -64,6 +64,12 @@ The Maltego Configuration File is available on GitHub as [`Maltego-Configuration
 
 ## Maltego Configuration
 
+### Maltego Entities
+#### Custom Entities
+The "_Link Analysis_" `cmlh.linkAnalysis` entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
+
+The "_Breach_" `haveibeenpwned.breach` entity is added to support the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and the "Name" of the breach for ["Getting a single breached site"](https://haveibeenpwned.com/API/v2#SingleBreach).
+
 ### Maltego Transform Seed
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned)
 
