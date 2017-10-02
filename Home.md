@@ -66,7 +66,9 @@ The Maltego Configuration File is available on GitHub as [`Maltego-Configuration
 
 ### Maltego Entities
 #### Custom Entities
-The "_Link Analysis_" `cmlh.linkAnalysis` entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
+The "_Link Analysis_" `cmlh.linkAnalysis` hidden entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
+
+The "_Error_" `cmlh.error` hidden entity is added to support error messages from [@haveibeenpwned API](https://haveibeenpwned.com/API/).
 
 The "_Breach_" `haveibeenpwned.breach` entity is added to support the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and the "Name" of the breach for ["Getting a single breached site"](https://haveibeenpwned.com/API/v2#SingleBreach).
 
