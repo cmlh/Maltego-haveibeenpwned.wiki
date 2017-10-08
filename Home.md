@@ -146,9 +146,9 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 2. Select "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the `Convert Breach to Domain` Maltego Transform.
 
 ### API v2
-The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach.
+The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach:
 1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Account v2` Maltego Transform.
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v2` Maltego Transform.
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Pastes v2` Maltego Transform.
 1. Select "_Domain_" `maltego.Domain` Maltego Entities and execute the `Getting all breached sites in the system` Maltego Transform. 
-1. Select The red, Yellow and Green Bookmarks.
+1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
