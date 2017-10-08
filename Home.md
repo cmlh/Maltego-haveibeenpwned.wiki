@@ -4,7 +4,7 @@
 
 ### APIv1
 
-~~The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is supported.~~
+The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is supported.
 
 It is expected that the [API v1](https://haveibeenpwned.com/API/v1) will be deprecated sometime in the future for the more recent [API v2](https://haveibeenpwned.com/API/v2).
 
@@ -32,9 +32,9 @@ There is **no** rate limit to the [Getting all breached sites in the system](htt
 
 ## HTTP Status Code 
 ### APIv1
-~~The following HTTP Status Codes of [APIv1](https://haveibeenpwned.com/API/v1) are supported:~~
-- ~~`400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.~~
-- ~~`404 "Not Found"` i.e. the e-mail address has not been breached.~~
+The following HTTP Status Codes of [APIv1](https://haveibeenpwned.com/API/v1) are supported:~~
+- `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
+- `404 "Not Found"` i.e. the e-mail address has not been breached.
 ### APIv2
 The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCodes) of APIv2 are supported:
 - `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
@@ -60,7 +60,7 @@ The haveibeenpwned Maltego integration can be installed with the Maltego Transfo
 ![m4 Transform Hub](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Transform_Hub-Select-Install.png) 
 
 ### Maltego Configuration File
-The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration-haveibeenpwned.mtz)
+The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned.mtz) and [`Maltego-Configuration-haveibeenpwned-Deprecated.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned-Deprecated.mtz)
 
 ## Maltego Configuration
 
@@ -73,23 +73,23 @@ The "_Error_" `cmlh.error` hidden entity is added to support error messages from
 The "_Breach_" `haveibeenpwned.breach` entity is added to support the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and the "Name" of the breach for ["Getting a single breached site"](https://haveibeenpwned.com/API/v2#SingleBreach).
 
 ### Maltego Transform Seed
-The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned)
+The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned) and [`https://cetas.paterva.com/TDS/runner/showseed/HIBP`](https://cetas.paterva.com/TDS/runner/showseed/HIBP)
 
 ### Maltego Transforms
 All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
-1. ~~From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)~~
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
 1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
-1. ~~From "_Phrase_" `maltego.Phrase` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)~~
+1. From "_Phrase_" `maltego.Phrase` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)~~
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
 
 ### Maltego Transform Set
 The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Breached [E-mail] Account` and `Pastes` Maltego Transforms.
 
 ### Maltego Machines
-There are two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress`.
+There are two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress` and either `v1` or `v2` of the @haveibeenpwned API 
 
 ![Start a Maltego Machine](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Start_a_Machine.png)
 
@@ -139,8 +139,8 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 ## Recommended Workflow
 The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach.
 ### API v1
-1. ~~Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.~~
-2. ~~Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Getting a single breached site v2` Maltego Transform.~~
+1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.
+2. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Getting a single breached site v2` Maltego Transform.
 
 ### API v2
 1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Account v2` Maltego Transform.
