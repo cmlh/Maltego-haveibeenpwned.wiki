@@ -28,7 +28,7 @@ The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the followin
 
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
-There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) ~and [v1](https://haveibeenpwned.com/API/v1) API endpoints~.
+There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) and [v1](https://haveibeenpwned.com/API/v1) API endpoints.
 
 ## HTTP Status Code 
 ### APIv1
