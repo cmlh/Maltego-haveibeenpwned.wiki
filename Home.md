@@ -32,7 +32,7 @@ There is **no** rate limit to the [Getting all breached sites in the system](htt
 
 ## HTTP Status Code 
 ### APIv1
-The following HTTP Status Codes of [APIv1](https://haveibeenpwned.com/API/v1) are supported:~~
+The following HTTP Status Codes of [APIv1](https://haveibeenpwned.com/API/v1) are supported:
 - `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
 - `404 "Not Found"` i.e. the e-mail address has not been breached.
 ### APIv2
@@ -79,10 +79,12 @@ The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/s
 All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
+1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
+1. From "_Breach_" `haveibeenpwned.breach` To "_Domain_" `maltego.Domain`
 1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
-1. From "_Phrase_" `maltego.Phrase` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)~~
+1. From "_Phrase_" `maltego.Phrase` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
 
 ### Maltego Transform Set
