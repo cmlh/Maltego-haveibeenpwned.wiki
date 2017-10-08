@@ -142,7 +142,7 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 
 ### API v1
 1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.
-1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.
+1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Alias v1` Maltego Transform.
 2. Select "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the `Convert Breach to Domain` Maltego Transform.
 
 ### API v2
