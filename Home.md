@@ -52,15 +52,17 @@ The [Creative Commons Attribution 4.0 International License of haveibeenpwned](h
 
 The **[Maltego Transform Hub](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-transform-hub) is the preferred installation method** for end users with Maltego clients from [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html) and onwards, i.e. v4.1 "m4", "CE" (Community Edition), "Classic" and "XL".
 
-End users with Maltego clients prior to the [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html), i.e. v3.3 "Radium", v3.4 "Tungsten" and v.3.5 "Carbon" are no longer supported due to the rotation of the X.509 Certificate in these versions [of the Maltego clients].
+The [Maltego Transform Hub](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-transform-hub) **does not install** [`Maltego-Configuration-haveibeenpwned-Deprecated.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned-Deprecated.mtz) and consequently this has to be [manually imported into Maltego](https://docs.paterva.com/en/user-guide/ribbon-menu/import-export-tab/#import-config).
+
+End users with Maltego clients prior to the [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html), i.e. v3.3 "Radium", v3.4 "Tungsten" and v.3.5 "Carbon" are **no longer supported** due to the rotation of the X.509 Certificate in these versions [of the Maltego clients].
  
 ### Maltego Transform Hub
 The haveibeenpwned Maltego integration can be installed with the Maltego Transform Hub by dragging the mouse over and then clicking the _"Install"_ button as per the following screenshot of the Maltego Client User Interface (UI):
 
 ![m4 Transform Hub](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Transform_Hub-Select-Install.png) 
 
-### Maltego Configuration File
-The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned.mtz) and [`Maltego-Configuration-haveibeenpwned-Deprecated.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned-Deprecated.mtz)
+### Maltego Configuration Files
+The Maltego Configuration Files are available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned.mtz) and [`Maltego-Configuration-haveibeenpwned-Deprecated.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned-Deprecated.mtz)
 
 ## Maltego Configuration
 
