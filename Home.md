@@ -158,4 +158,4 @@ The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibee
 1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached sitev2 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform
 1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
 
-The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is returned by the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is already returned by the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
