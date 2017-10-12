@@ -159,3 +159,8 @@ The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibee
 1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
 
 The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is already returned by the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+
+## Example Graphs
+The [`Maltego-Graphs` directory](https://github.com/cmlh/Maltego-haveibeenpwned/tree/master/Maltego-Graphs) contains the following:
+- Historical test data from the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and [v2](https://haveibeenpwned.com/API/v2) web pages.
+- All `Breach` entities at the time that represent the [_Pwned Websites_ web page on @haveibeenpwned](https://haveibeenpwned.com/PwnedWebsites)
