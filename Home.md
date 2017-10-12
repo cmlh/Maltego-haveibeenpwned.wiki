@@ -149,12 +149,12 @@ The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibee
 ### API v1
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the [`Breached Alias v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-2. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Convert Breach to Domain v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 
 ### API v2
 1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the [`Breached Alias v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Pastes v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the [`Getting all breached sites in the system`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached site`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform
+1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached sitev2 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform
+1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
