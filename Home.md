@@ -14,7 +14,7 @@ All haveibeenpwned APIv2 endpoints are supported that integrate with [Maltego] e
 
 1. [All breaches for an account i.e. e-mail and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount)
 
-1. [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches), including the `domain` parameter.
+1. [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches), with and without the `domain` parameter.
 
 1. [Getting a single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
 
