@@ -66,7 +66,7 @@ The Maltego Configuration Files are available on GitHub as [`Maltego-Configurati
 
 ## Maltego Configuration
 
-### Maltego Entities
+### Entities
 #### Custom Entities
 The "_Link Analysis_" `cmlh.linkAnalysis` hidden entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
 
@@ -74,10 +74,10 @@ The "_Error_" `cmlh.error` hidden entity is added to support error messages from
 
 The "_Breach_" `haveibeenpwned.breach` entity is added to support the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and the "Name" of the breach for ["Getting a single breached site"](https://haveibeenpwned.com/API/v2#SingleBreach).
 
-### Maltego Transform Seed
+### Transform Seed
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned) and [`https://cetas.paterva.com/TDS/runner/showseed/HIBP`](https://cetas.paterva.com/TDS/runner/showseed/HIBP)
 
-### Maltego Transforms
+### Transforms
 All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
@@ -89,17 +89,17 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. From "_Breach_" `breach.Name` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
 
-### Maltego Transform Set
+### Transform Set
 The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Breached [E-mail] Account` and `Pastes` Maltego Transforms.
 
-### Maltego Machines
+### Machines
 There are two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress` and either `v1` or `v2` of the @haveibeenpwned API 
 
 ![Start a Maltego Machine](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Start_a_Machine.png)
 
 ![Maltego Machines Menu](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Machines.png)
 
-### Maltego User Interface (UI) Messages
+### User Interface (UI) Messages
 
 #### All Maltego Transforms
 
@@ -113,14 +113,14 @@ _"@haveibeenpwned is licensed under Creative Commons Attribution 4.0 Internation
 
 _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 
-### Maltego Entity Display Information
+### Display Information
 [`haveibeenpwned Deep Links`](https://haveibeenpwned.com/FAQs) are inserted into each "_E-mail Address_" and "_Alias_" entity.
 
 [`haveibeenpwned Pwned Websites`](https://haveibeenpwned.com/PwnedWebsites) are inserted into each "_Domain_" entity.
 
 [`haveibeenpwned Creative Commons Attribution 4.0 International License`](https://haveibeenpwned.com/API/v2#License) is inserted to each returned Maltego Entity.
 
-### Maltego Entity Bookmark
+### Bookmarks
 
 #### Errors
 * ~~Orange~~ Purple - Exceeded Rate Limit of API
