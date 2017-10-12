@@ -144,7 +144,7 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 
 The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow these approaches.
 
-The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v2) rather than [APIv1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1) which also has the advantage of not needing to transform `breach` to a possibly non-existent `domain`.
+The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v2) rather than [APIv1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1).
 
 ### API v1
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
@@ -156,5 +156,6 @@ The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibee
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Pastes v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached sitev2 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform
-1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
+
+The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is returned by the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
