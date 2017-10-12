@@ -142,15 +142,19 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
   
 ## Recommended Workflow
 
+The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow these approaches.
+
+The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v2) rather than [APIv1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1).
+
 ### API v1
-1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.
-1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Alias v1` Maltego Transform.
-2. Select "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the `Convert Breach to Domain` Maltego Transform.
+1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v1` Maltego Transform.
+1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Alias v1` Maltego Transform.
+2. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the `Convert Breach to Domain` Maltego Transform.
 
 ### API v2
-The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow this approach:
-1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Alias v2` Maltego Transform.
-1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v2` Maltego Transform.
-1. Select "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Pastes v2` Maltego Transform.
-1. Select "_Domain_" `maltego.Domain` Maltego Entities and execute the `Getting all breached sites in the system` Maltego Transform. 
+1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the `Breached Alias v2` Maltego Transform.
+1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Breached E-mail v2` Maltego Transform.
+1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the `Pastes v2` Maltego Transform.
+1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the `Getting all breached sites in the system` Maltego Transform.
+1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached site`](https://haveibeenpwned.com/API/v2#SingleBreach) Maltego Transform
 1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
