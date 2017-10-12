@@ -164,3 +164,5 @@ The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwn
 The [`Maltego-Graphs` directory](https://github.com/cmlh/Maltego-haveibeenpwned/tree/master/Maltego-Graphs) contains the following:
 - Historical test data from the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and [v2](https://haveibeenpwned.com/API/v2) web pages.
 - All `Breach` entities at the time that represent the [_Pwned Websites_ web page on @haveibeenpwned](https://haveibeenpwned.com/PwnedWebsites)
+
+Both the newer m4 `mtgx` and older 3 `mtgl` file formats are included.
