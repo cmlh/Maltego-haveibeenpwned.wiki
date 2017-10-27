@@ -74,6 +74,9 @@ The "_Error_" `cmlh.error` hidden entity is added to support error messages from
 
 The "_Breach_" `haveibeenpwned.breach` entity is added to support the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and the "Name" of the breach for ["Getting a single breached site"](https://haveibeenpwned.com/API/v2#SingleBreach).
 
+The "_Password_" `haveibeenpwned.Password` entity is added to support the [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2#PwnedPasswords).
+
+
 ### Transform Seed
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned) and [`https://cetas.paterva.com/TDS/runner/showseed/HIBP`](https://cetas.paterva.com/TDS/runner/showseed/HIBP)
 
@@ -90,7 +93,7 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
 
 ### Transform Set
-The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Breached [E-mail] Account` and `Pastes` Maltego Transforms.
+The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Pastes` Maltego Transforms of the [@haveibeenpwned API v2 endpoint](https://haveibeenpwned.com/API/v2). `Breached [E-mail] Account` of the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) (if imported) and [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2) endpoints.
 
 ### Machines
 There are two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress` and either `v1` or `v2` of the @haveibeenpwned API 
