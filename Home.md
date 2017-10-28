@@ -91,6 +91,8 @@ All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego 
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
 1. From "_Breach_" `breach.Name` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
+1. From "_Password_" `haveibeenpwned.Password` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)
+1. From "_SHA-1 Hash_" `maltego.Hash` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)
 
 ### Transform Set
 The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Pastes` Maltego Transforms of the [@haveibeenpwned API v2 endpoint](https://haveibeenpwned.com/API/v2). `Breached [E-mail] Account` of the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) (if imported) and [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2) endpoints.
@@ -158,10 +160,16 @@ The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibee
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Pastes v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached site v2 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform
-1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
+1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached site v2 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 
 The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is already returned by the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+
+1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+
+The [`Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Hash` is already returned by the [`Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+
+1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
 
 ## Example Graphs
 The [`Maltego-Graphs` directory](https://github.com/cmlh/Maltego-haveibeenpwned/tree/master/Maltego-Graphs) contains the following:
