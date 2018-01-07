@@ -177,3 +177,6 @@ The [`Maltego-Graphs` directory](https://github.com/cmlh/Maltego-haveibeenpwned/
 - All `Breach` entities at the time that represent the [_Pwned Websites_ web page on @haveibeenpwned](https://haveibeenpwned.com/PwnedWebsites)
 
 ~~Both the newer m4 `mtgx` and older 3 `mtgl` file formats are included.~~
+
+## Uptime Status
+The uptime status web page has been published at https://stats.uptimerobot.com/GMwJ3hYMY
