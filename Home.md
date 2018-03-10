@@ -1,14 +1,14 @@
 # Maltego Integration
-# "Have I been pwned?"
+# "Have I Been Pwned?"
 ## Supported API Endpoints
-
-### APIv1
+### "Have I Been Pwned?"
+#### APIv1
 
 The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is supported.
 
 It is expected that the [API v1](https://haveibeenpwned.com/API/v1) will be deprecated sometime in the future for the more recent [API v2](https://haveibeenpwned.com/API/v2).
 
-### APIv2
+#### APIv2
 
 All haveibeenpwned APIv2 endpoints are supported that integrate with [Maltego] entities and includes the following:
 
@@ -20,7 +20,7 @@ All haveibeenpwned APIv2 endpoints are supported that integrate with [Maltego] e
 
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
-## Rate Limit
+##### Rate Limit
 
 The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the following of haveibeenpwned APIv2 endpoints are supported:
 
@@ -29,6 +29,19 @@ The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the followin
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
 There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) and [v1](https://haveibeenpwned.com/API/v1) API endpoints.
+
+### "Pwned Passwords"
+#### APIv1
+The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) is supported.
+#### APIv2
+All APIv2 endpoints are supported that integrate with [Maltego] Entities and includes the following:
+
+1. [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange)
+
+1. [Searching by Password](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword)
+
+It is expected that the [Searching by Password](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) will be deprecated sometime in the future for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) according to this [Tweet](https://twitter.com/troyhunt/status/969009101232472064).
+
 
 ## HTTP Status Code 
 ### APIv1
