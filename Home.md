@@ -183,6 +183,8 @@ The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwn
 
 For both API v1 and API v2 The [`hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed as the `Hash` is already returned by the [`[cleartext] password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) related Maltego Transform.
 
+The **recommended workflow** is [API v2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Home/_edit#api-v2-1) rather than [API v1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1-1).
+
 #### API v1
 1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v1 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v1 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
