@@ -160,29 +160,38 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
   
 ## Recommended Workflow
 
+### "Have I Been Pwned?"
 The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow these approaches.
 
 The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v2) rather than [APIv1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1).
 
-### API v1
+#### API v1
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the [`Breached Alias v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 
-### API v2
+#### API v2
 1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the [`Breached Alias v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Pastes v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached site v2 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
 
 The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is already returned by the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 
-1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+### "Pwned Passwords"
 
-The [`Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Hash` is already returned by the [`Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+For both API v1 and API v2 The [`hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed as the `Hash` is already returned by the [`[cleartext] password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) related Maltego Transform.
 
-1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
+#### API v1
+1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v1 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v1 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+#### API v2
+1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v2 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+
+
+
 
 ## Example Graphs
 The [`Maltego-Graphs` directory](https://github.com/cmlh/Maltego-haveibeenpwned/tree/master/Maltego-Graphs) contains the following:
