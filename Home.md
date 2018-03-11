@@ -2,15 +2,15 @@
 # "Have I Been Pwned?"
 ## Supported API Endpoints
 ### "Have I Been Pwned?"
-#### APIv1
+#### API v1
 
 The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is supported.
 
 It is expected that the [API v1](https://haveibeenpwned.com/API/v1) will be deprecated sometime in the future for the more recent [API v2](https://haveibeenpwned.com/API/v2).
 
-#### APIv2
+#### API v2
 
-All haveibeenpwned APIv2 endpoints are supported that integrate with [Maltego] entities and includes the following:
+All haveibeenpwned API v2 endpoints are supported that integrate with [Maltego] entities and includes the following:
 
 1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias
 
@@ -22,7 +22,7 @@ All haveibeenpwned APIv2 endpoints are supported that integrate with [Maltego] e
 
 ##### Rate Limit
 
-The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the following of haveibeenpwned APIv2 endpoints are supported:
+The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the following of haveibeenpwned API v2 endpoints are supported:
 
 1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias.
 
@@ -31,10 +31,10 @@ The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the followin
 There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) and [v1](https://haveibeenpwned.com/API/v1) API endpoints.
 
 ### "Pwned Passwords"
-#### APIv1
+#### API v1
 The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) is supported.
-#### APIv2
-All APIv2 endpoints are supported that integrate with [Maltego] Entities and includes the following:
+#### API v2
+All API v2 endpoints are supported that integrate with [Maltego] Entities and includes the following:
 
 1. [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange)
 
@@ -44,12 +44,12 @@ It is expected that the [Searching by Password](https://haveibeenpwned.com/API/v
 
 
 ## HTTP Status Code 
-### APIv1
-The following HTTP Status Codes of [APIv1](https://haveibeenpwned.com/API/v1) are supported:
+### API v1
+The following HTTP Status Codes of [API v1](https://haveibeenpwned.com/API/v1) are supported:
 - `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
 - `404 "Not Found"` i.e. the e-mail address has not been breached.
-### APIv2
-The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCodes) of APIv2 are supported:
+### API v2
+The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCodes) of API v2 are supported:
 - `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
 - `403 "Forbidden"` i.e. no [user agent](https://haveibeenpwned.com/API/v2#UserAgent) header was specified in the request to the "Have I been pwned?" API.
 - `404 "Not Found"` i.e. the e-mail address or alias has not been breached or [the e-mail address is not] listed in a Paste.
@@ -94,7 +94,7 @@ The "_Password_" `haveibeenpwned.Password` entity is added to support the [@have
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned) and [`https://cetas.paterva.com/TDS/runner/showseed/HIBP`](https://cetas.paterva.com/TDS/runner/showseed/HIBP)
 
 ### Transforms
-All haveibeenpwned APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
+All haveibeenpwned API v2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
 1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
@@ -163,7 +163,7 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 ### "Have I Been Pwned?"
 The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow these approaches.
 
-The **recommended workflow** is [APIv2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v2) rather than [APIv1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1).
+The **recommended workflow** is [API v2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v2) rather than [API v1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1).
 
 #### API v1
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
