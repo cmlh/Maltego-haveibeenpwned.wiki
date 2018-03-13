@@ -191,9 +191,8 @@ The **recommended workflow** is [API v2](https://github.com/cmlh/Maltego-haveibe
 #### API v2
 1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v2 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-
-
-
+1. Click the ["_Ball size by Weight_"](https://www.paterva.com/web7/docs/userguides/user_guide.php#views)
+![Ball size by Weight](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-Ball_Size_by_Weight.png)  
 
 ## Example Graphs
 The [`Maltego-Graphs` directory](https://github.com/cmlh/Maltego-haveibeenpwned/tree/master/Maltego-Graphs) contains the following:
