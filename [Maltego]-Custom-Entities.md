@@ -1,29 +1,44 @@
 # Custom Entities
 
-## API v2
+## "Pwned Password"
 
-### hibp.v2.Password
-The `hibp.v2.Password` entity represents a plaintext password submitted to ["_Pwned Passwords_"](https://haveibeenpwned.com/api/v2/#PwnedPasswords).
+### pp.Password
+The `pp.Password` entity represents a plaintext password submitted to ["_Pwned Passwords_"](https://haveibeenpwned.com/api/v2/#PwnedPasswords).
 
 This design pattern is based on the expectation that end users will attempt to submit a value which is not related to a password, such as the value of all selected [`maltego.Phrase`](https://docs.paterva.com/en/entity-guide/standard_entities/personal/Phrase/) entities on their [Maltego] graph.
 
-The `hibp.v2.Password` entity inherits from the [`maltego.Hash`](https://docs.paterva.com/en/entity-guide/standard_entities/personal/Phrase/) parent entity.  However, the "_Password_" rather than the inherited "_Hash_" [Entity] Value, is configured within the `Display Settings` Tab 
-
 | Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
 | ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
-| _Password_ | _Password_ | `hibp.v2.Password` | `maltego.Hash` | `Technology` -> `Password` |
+| _Password_ | _Password_ | `pp.Password` | `maltego.Hash` | `Technology` -> `Password` |
 
 | Category |
 | --- |
-| _Have I Been Pwned?_ |
+| _Penetration Testing_ |
 
 | Name | Type | Required | Read Only | Display Name  | Description | Default Value | Sample Value|
 | --- | --- | ---- | --- | --- | --- | --- | --- |
-| `password` | `String` | `Checked`  | `Unchecked` | _Password_ | _Plaintext Password_ | _Password_ | _Password_ |
+| `password` | `String` | `Checked`  | `Unchecked` | _Password_ | _Plaintext Password_ | _p@55w0rd_ | _p@55w0rd_ |
 
 | Plural Display Name | Palette item |
 | ------------------- | ------------ |
 | _Passwords_     | `Checked`  |
+
+### pp.Hash
+The `pp.Hash` entity represents the SHA-1 Hash submitted to [_"Pwned Passwords" "Searching by password"_](https://haveibeenpwned.com/api/v2/#SearchingPwnedPasswordsByPassword) and the first five character of the SHA-1 Hash [_"Pwned Passwords" "Searching by range"_](https://haveibeenpwned.com/api/v2/#SearchingPwnedPasswordsByRange).
+
+The `pp.Password` entity inherits from the [`maltego.Hash`](https://docs.paterva.com/en/entity-guide/standard_entities/personal/Phrase/) parent entity.
+
+| Category |
+| --- |
+| _Penetration Testing_ |
+
+| Name | Type | Required | Read Only | Display Name  | Description | Default Value | Sample Value|
+| --- | --- | ---- | --- | --- | --- | --- | --- |
+| `Range` | `String` | `Checked`  | `Unchecked` | _Range_ | _First 5 character of SHA-1 Hash_ | _21BD1_ | _21BD1_ |
+
+| Plural Display Name | Palette item |
+| ------------------- | ------------ |
+| _Hashes_     | `Checked`  |
 
 ### hibp.v2.Breach
 The `hibp.v2.Breach` entity represents the ["_name of a breached site_"](https://haveibeenpwned.com/api/v2/#SingleBreach).
@@ -59,6 +74,6 @@ The `hibp.v1.PwnedWebsite` entity represents the ["_Pwned Website_"](https://hav
 | _Have I Been Pwned?_ |
 
  
-The "_Link Analysis_" `cmlh.linkAnalysis` hidden entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
+The "_Node_" `cmlh.Node` hidden entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
 
-The "_Error_" `cmlh.error` hidden entity is added to support error messages from [@haveibeenpwned API](https://haveibeenpwned.com/API/).
+The "_Error_" `cmlh.Error` hidden entity is added to support error messages from [@haveibeenpwned API](https://haveibeenpwned.com/API/).
