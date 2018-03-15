@@ -1,5 +1,9 @@
 # Custom Entities
 
+The "_Node_" `cmlh.Node` hidden entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
+
+The "_Error_" `cmlh.Error` hidden entity is added to support error messages from [@haveibeenpwned API](https://haveibeenpwned.com/API/).
+
 ## "Pwned Password"
 
 ### pp.Password
@@ -72,8 +76,3 @@ The `hibp.v1.PwnedWebsite` entity represents the ["_Pwned Website_"](https://hav
 | Category |
 | --- |
 | _Have I Been Pwned?_ |
-
- 
-The "_Node_" `cmlh.Node` hidden entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
-
-The "_Error_" `cmlh.Error` hidden entity is added to support error messages from [@haveibeenpwned API](https://haveibeenpwned.com/API/).
