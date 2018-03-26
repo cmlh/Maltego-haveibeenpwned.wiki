@@ -40,7 +40,13 @@ All API v2 endpoints are supported that integrate with [Maltego] Entities and in
 
 1. [Searching by Password](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword)
 
-It is expected that the [Searching by Password](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) will be deprecated sometime in the future for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) according to this [Tweet](https://twitter.com/troyhunt/status/969009101232472064).
+It is expected that the [Searching by Password v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) will be deprecated sometime in the future for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) according to this [Tweet](https://twitter.com/troyhunt/status/969009101232472064).
+
+##### Rate Limit
+
+The [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) of Pwned Passwords v1 endpoints is supported.
+
+There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) for the API v2 endpoint.
 
 
 ## HTTP Status Code 
