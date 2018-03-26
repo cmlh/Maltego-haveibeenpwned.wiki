@@ -62,7 +62,14 @@ The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCode
 - `429 "Too Many Requests"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the "Have I been pwned?" API has been exceeded.
 - `503 "Service Unavailable"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) continues to be exceed ed over a period of time.
 
-## License
+## Acceptable Use
+
+It is possible to violate the "_Querying the data for purposes that are intended to cause harm to the victims of data breaches_" of the [Acceptable Use](https://haveibeenpwned.com/API/v2#AcceptableUse) policy.
+
+@troyhunt can be reached for clarification at https://www.troyhunt.com/contact/
+
+
+### License
 
 The [Creative Commons Attribution 4.0 International License of haveibeenpwned](https://haveibeenpwned.com/API/v2#License) is supported.
 
