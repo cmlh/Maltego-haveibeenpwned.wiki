@@ -154,23 +154,21 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 ### Bookmarks
 
 #### Errors
+* ~~Orange~~ Purple - E-mail address not RFC 822 conformant
 * ~~Orange~~ Purple - Exceeded Rate Limit of API
 * ~~Orange~~ Purple - No `User-Agent` Request Header specified
-* ~~Orange~~ Purple - E-mail address not RFC 822 conformant
 * ~~Orange~~ Purple - Unicode Encoding Error
 
 #### "Have I been pwned?"
-* Red - Verified breach
-* Yellow - Unverified breach
-* Green - No breach recorded
-* Green - E-mail address not found in pastes
-
-##### Proposed
 * Red - Retired breach
 * Red - Sensitive breach
-* Yellow - Spam list
+* Red - Verified breach
 * Yellow - Fabricated breach
-  
+* Yellow - Spam list
+* Yellow - Unverified breach
+* Green - E-mail address not found in pastes
+* Green - No breach recorded
+
 ## Recommended Workflow
 
 ### "Have I Been Pwned?"
