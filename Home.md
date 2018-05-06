@@ -31,16 +31,12 @@ The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the followin
 There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) and [v1](https://haveibeenpwned.com/API/v1) API endpoints.
 
 ### "Pwned Passwords"
-#### API v1
-The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) is supported.
+#### ~API v1~
+The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) was ~supported.~ deprecated on **1 June 2018** as per [@cmlh comment to the Blog Post by @troyhunt]( https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/#comment-3886783676)
 #### API v2
-All API v2 endpoints are supported that integrate with [Maltego] Entities and includes the following:
+The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v2 endpoint is supported .
 
-1. [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange)
-
-1. [Searching by Password](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword)
-
-It is expected that the [Searching by Password v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) will be deprecated sometime in the future for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) according to this [Tweet](https://twitter.com/troyhunt/status/969009101232472064).
+The [Searching by Password v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) was deprecated for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) on **1 June 2018** as per this [Blog Post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.
 
 ##### Rate Limit
 
