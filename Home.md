@@ -34,15 +34,17 @@ There is **no** rate limit to the [Getting all breached sites in the system](htt
 #### ~API v1~
 The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) was ~supported.~ deprecated on **1 June 2018** as per [@cmlh comment to the Blog Post by @troyhunt]( https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/#comment-3886783676)
 #### API v2
-The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v2 endpoint is supported .
+The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v2 endpoint is supported. .
+#### API v3
+The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v3 endpoint is supported.
 
 The [Searching by Password v2](https://web.archive.org/web/20180526073019/https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) was deprecated for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) on **1 June 2018** as per this [Blog Post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.
 
 ##### Rate Limit
 
-The [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) of Pwned Passwords v1 endpoints is supported.
+~The [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) of Pwned Passwords v1 endpoints is supported.~
 
-There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) for the API v2 endpoint.
+There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) for the API v2 and [API] v3 endpoints.
 
 
 ## HTTP Status Code 
@@ -113,8 +115,8 @@ All haveibeenpwned API v2 endpoints are supported that are applicable to Maltego
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
 1. From "_Breach_" `breach.Name` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
-1. From "_Password_" `haveibeenpwned.Password` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)
-1. From "_SHA-1 Hash_" `maltego.Hash` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)
+1. ~From "_Password_" `haveibeenpwned.Password` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)~
+1. ~From "_SHA-1 Hash_" `maltego.Hash` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)~
 
 ### Transform Set
 The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Pastes` Maltego Transforms of the [@haveibeenpwned API v2 endpoint](https://haveibeenpwned.com/API/v2). `Breached [E-mail] Account` of the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) (if imported) and [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2) endpoints.
@@ -159,6 +161,19 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 * Red - Retired breach
 * Red - Sensitive breach
 * Red - Verified breach
+* ~~Orange~~ Purple - No Domain for Breach [Name]
+* Yellow - Fabricated breach
+* Yellow - Spam list
+* Yellow - Unverified breach
+* Green - E-mail address not found in pastes
+* Green - No breach recorded
+
+### Links
+
+#### "Have I been pwned?"
+* Red - Retired breach
+* Red - Sensitive breach
+* Red - Verified breach
 * Yellow - Fabricated breach
 * Yellow - Spam list
 * Yellow - Unverified breach
@@ -193,13 +208,19 @@ For both API v1 and API v2 The [`hashed password pwned?`](https://github.com/cml
 The **recommended workflow** is [API v2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Home/_edit#api-v2-1) rather than [API v1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1-1).
 
 #### API v1
-1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v1 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v1 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. ~Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v1 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
+1. ~Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v1 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
 #### API v2
-1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v2 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. ~Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
+1. ~Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v2 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
+1. ~Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
+1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 What is the k-anonymity of SHA-1 Hash?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Click the ["_Ball size by Weight_"](https://www.paterva.com/web7/docs/userguides/user_guide.php#views)
 ![Ball size by Weight](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-Ball_Size_by_Weight.png)  
+#### API v3
+1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 What is the k-anonymity of SHA-1 Hash?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Click the ["_Ball size by Weight_"](https://www.paterva.com/web7/docs/userguides/user_guide.php#views)
+![Ball size by Weight](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-Ball_Size_by_Weight.png) 
 
 ## Example Graphs
 The [`Maltego-Graphs` directory](https://github.com/cmlh/Maltego-haveibeenpwned/tree/master/Maltego-Graphs) contains the following:
