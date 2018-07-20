@@ -100,7 +100,7 @@ The "_Error_" `cmlh.error` hidden entity is added to support error messages from
 
 The "_Breach_" `haveibeenpwned.breach` entity is added to support the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and the "Name" of the breach for ["Getting a single breached site"](https://haveibeenpwned.com/API/v2#SingleBreach).
 
-The "_Password_" `haveibeenpwned.Password` entity is added to support the [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2#PwnedPasswords).
+~The "_Password_" `haveibeenpwned.Password` entity is added to support the [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2#PwnedPasswords).~
 
 
 ### Transform Seed
