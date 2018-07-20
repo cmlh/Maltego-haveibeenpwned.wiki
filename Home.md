@@ -35,10 +35,12 @@ There is **no** rate limit to the [Getting all breached sites in the system](htt
 The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) was ~supported.~ deprecated on **1 June 2018** as per [@cmlh comment to the Blog Post by @troyhunt]( https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/#comment-3886783676)
 #### API v2
 The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v2 endpoint is supported. .
-#### API v3
-The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v3 endpoint is supported.
 
 The [Searching by Password v2](https://web.archive.org/web/20180526073019/https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) was deprecated for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) on **1 June 2018** as per this [Blog Post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.
+#### API v3
+The [Searching by Range v3](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v3 endpoint is supported.
+
+
 
 ##### Rate Limit
 
