@@ -12,13 +12,15 @@ It is expected that the [API v1](https://haveibeenpwned.com/API/v1) will be depr
 
 All haveibeenpwned API v2 endpoints are supported that integrate with [Maltego] entities and includes the following:
 
-1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias
+1. [All breaches for an account i.e. e-mail address and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount), with and without the `truncateResponse` parameter.
 
 1. [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches), with and without the `domain` parameter.
 
 1. [Getting a single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
 
-1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).
+1. [Getting all pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).
+
+1. [Getting all data classes](https://haveibeenpwned.com/API/v2#AllDataClasses)
 
 ##### Rate Limit
 
@@ -32,11 +34,11 @@ There is **no** rate limit to the [Getting all breached sites in the system](htt
 
 ### "Pwned Passwords"
 #### ~API v1~
-The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) was ~supported.~ deprecated on **1 June 2018** as per [@cmlh comment to the Blog Post by @troyhunt]( https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/#comment-3886783676)
+~The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) was deprecated on **1 June 2018** as per [@cmlh comment to the Blog Post by @troyhunt]( https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/#comment-3886783676)~
 #### API v2
-The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v2 endpoint is supported. .
+The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v2 endpoint is supported.
 
-The [Searching by Password v2](https://web.archive.org/web/20180526073019/https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) was deprecated for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) on **1 June 2018** as per this [Blog Post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.
+~The [Searching by Password v2](https://web.archive.org/web/20180526073019/https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) was deprecated for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) on **1 June 2018** as per this [Blog Post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.~
 #### API v3
 The [Searching by Range v3](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v3 endpoint is supported.
 
@@ -76,9 +78,9 @@ The [Creative Commons Attribution 4.0 International License of haveibeenpwned](h
 # Maltego
 ## Installation
 
-The **[Maltego Transform Hub](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-transform-hub) is the preferred installation method** for end users with Maltego clients from [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html) and onwards, i.e. v4.1 "m4", "CE" (Community Edition), "Classic" and "XL".
+The **[Maltego Transform Hub](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-transform-hub) is the preferred installation method** for end users with Maltego clients from [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html) and onwards, including the "CE" (Community Edition), "Classic" and "XL" of ["m4"](http://maltego.blogspot.com/2016/05/maltego-4-its-finally-time.html).
 
-The [Maltego Transform Hub](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-transform-hub) **does not install** [`Maltego-Configuration-haveibeenpwned-Deprecated.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned-Deprecated.mtz) and consequently this has to be [manually imported into Maltego](https://docs.paterva.com/en/user-guide/ribbon-menu/import-export-tab/#import-config).
+The [Maltego Transform Hub](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-transform-hub) **does not install** [`Maltego-Configuration-HIBP.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-HIBP.mtz) and consequently this has to be [manually imported into Maltego](https://docs.paterva.com/en/user-guide/ribbon-menu/import-export-tab/#import-config).
 
 End users with Maltego clients prior to the [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html), i.e. v3.3 "Radium", v3.4 "Tungsten" and v.3.5 "Carbon" are **no longer supported** due to the rotation of the X.509 Certificate in these versions [of the Maltego clients].
  
@@ -88,7 +90,7 @@ The haveibeenpwned Maltego integration can be installed with the Maltego Transfo
 ![m4 Transform Hub](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Transform_Hub-Select-Install.png) 
 
 ### Maltego Configuration Files
-The Maltego Configuration Files are available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned.mtz) and [`Maltego-Configuration-haveibeenpwned-Deprecated.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned-Deprecated.mtz)
+The Maltego Configuration Files are available on GitHub as [`Maltego-Configuration-haveibeenpwned.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-haveibeenpwned.mtz) and [`Maltego-Configuration-HIBP.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/master/Maltego-Configuration/Maltego-Configuration-HIBP.mtz)
 
 ## Maltego Configuration
 
@@ -220,7 +222,7 @@ The **recommended workflow** is [API v2](https://github.com/cmlh/Maltego-haveibe
 1. Click the ["_Ball size by Weight_"](https://www.paterva.com/web7/docs/userguides/user_guide.php#views)
 ![Ball size by Weight](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-Ball_Size_by_Weight.png)  
 #### API v3
-1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 What is the k-anonymity of SHA-1 Hash?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v3 What is the k-anonymity of SHA-1 Hash?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Click the ["_Ball size by Weight_"](https://www.paterva.com/web7/docs/userguides/user_guide.php#views)
 ![Ball size by Weight](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-Ball_Size_by_Weight.png) 
 
@@ -229,7 +231,7 @@ The [`Maltego-Graphs` directory](https://github.com/cmlh/Maltego-haveibeenpwned/
 - Historical test data from the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and [v2](https://haveibeenpwned.com/API/v2) web pages.
 - All `Breach` entities at the time that represent the [_Pwned Websites_ web page on @haveibeenpwned](https://haveibeenpwned.com/PwnedWebsites)
 
-~~Both~~ the newer m4 `mtgx` ~~and older 3 `mtgl`~~ file formats are included.
+~~Both~~ the newer m4 `mtgx` ~~and older 3 `mtgl`~~ file formats are supported.
 
 ## Uptime Status
 The uptime status web page has been published at https://stats.uptimerobot.com/GMwJ3hYMY
