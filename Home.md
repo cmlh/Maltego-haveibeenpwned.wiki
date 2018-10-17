@@ -169,8 +169,8 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 * Yellow - Fabricated breach
 * Yellow - Spam list
 * Yellow - Unverified breach
-* Green - E-mail address not found in pastes
-* Green - No breach recorded
+* ~Green - E-mail address not found in pastes~
+* ~Green - No breach recorded~
 
 ### Links
 
@@ -181,8 +181,8 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 * Yellow - Fabricated breach
 * Yellow - Spam list
 * Yellow - Unverified breach
-* Green - E-mail address not found in pastes
-* Green - No breach recorded
+* ~Green - E-mail address not found in pastes~
+* ~Green - No breach recorded~
 
 ## Recommended Workflow
 
@@ -201,7 +201,7 @@ The **recommended workflow** is [API v2](https://github.com/cmlh/Maltego-haveibe
 1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Pastes v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached site v2 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select The _Red_, _Yellow_ and _Green_ Bookmarks.
+1. Select The _Red_, ~_Green_~ and _Yellow_  Bookmarks.
 
 The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is already returned by the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 
