@@ -4,13 +4,45 @@
 ### "Have I Been Pwned?"
 #### API v1
 
-The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is supported.
+##### Deprecated
 
-It is expected that the [API v1](https://haveibeenpwned.com/API/v1) will be deprecated sometime in the future for the more recent [API v2](https://haveibeenpwned.com/API/v2).
+The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is deprecated from 18 August 2019 as per ["Authentication and the Have I Been Pwned API" blog post](https://www.troyhunt.com/authentication-and-the-have-i-been-pwned-api/):
 
 #### API v2
 
 All haveibeenpwned API v2 endpoints are supported that integrate with [Maltego] entities and includes the following:
+
+1. ~[All breaches for an account i.e. e-mail address and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount), with and without the `truncateResponse` parameter.~
+
+1. [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches), with and without the `domain` parameter.
+
+1. [Getting a single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
+
+1. ~[Getting all pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).~
+
+1. [Getting all data classes](https://haveibeenpwned.com/API/v2#AllDataClasses)
+
+##### Rate Limit
+
+The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the following of haveibeenpwned API v2 endpoints are supported:
+
+1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias.
+
+1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
+
+There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) ~and [v1](https://haveibeenpwned.com/API/v1)~ API endpoint.
+
+##### Deprecated
+
+The following of haveibeenpwned API v2 endpoints are deprecated from 18 August 2019 as per ["Authentication and the Have I Been Pwned API" blog post](https://www.troyhunt.com/authentication-and-the-have-i-been-pwned-api/):
+
+1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias.
+
+1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
+
+#### API v3
+
+All haveibeenpwned API v3 endpoints are supported that integrate with [Maltego] entities and includes the following:
 
 1. [All breaches for an account i.e. e-mail address and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount), with and without the `truncateResponse` parameter.
 
@@ -24,13 +56,11 @@ All haveibeenpwned API v2 endpoints are supported that integrate with [Maltego] 
 
 ##### Rate Limit
 
-The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the following of haveibeenpwned API v2 endpoints are supported:
+The [rate limit](https://haveibeenpwned.com/API/v3#RateLimiting) of the following of haveibeenpwned API v3 endpoints are supported:
 
 1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias.
 
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
-
-There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) and [v1](https://haveibeenpwned.com/API/v1) API endpoints.
 
 ### "Pwned Passwords"
 #### ~API v1~
@@ -63,6 +93,14 @@ The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCode
 - `404 "Not Found"` i.e. the e-mail address or alias has not been breached or [the e-mail address is not] listed in a Paste.
 - `429 "Too Many Requests"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the "Have I been pwned?" API has been exceeded.
 - `503 "Service Unavailable"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) continues to be exceed ed over a period of time.
+
+### API v3
+The following [HTTP Status Codes](https://haveibeenpwned.com/API/v3#ResponseCodes) of API v3 are supported:
+- `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
+- `403 "Forbidden"` i.e. no [user agent](https://haveibeenpwned.com/API/v3#UserAgent) header was specified in the request to the "Have I been pwned?" API.
+- `404 "Not Found"` i.e. the e-mail address or alias has not been breached or [the e-mail address is not] listed in a Paste.
+- `429 "Too Many Requests"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the "Have I been pwned?" API has been exceeded.
+
 
 ## Acceptable Use
 
