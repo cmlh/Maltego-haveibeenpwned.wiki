@@ -39,26 +39,13 @@ There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-pa
 #### Pwned Passwords List v5
 The latest `Version 5` of [Pwned Passwords List](https://haveibeenpwned.com/Passwords) is supported.
 
-## HTTP Status Code 
-### API v1
-The following HTTP Status Codes of [API v1](https://haveibeenpwned.com/API/v1) are supported:
-- `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
-- `404 "Not Found"` i.e. the e-mail address has not been breached.
-### API v2
-The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCodes) of API v2 are supported:
-- `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
-- `403 "Forbidden"` i.e. no [user agent](https://haveibeenpwned.com/API/v2#UserAgent) header was specified in the request to the "Have I been pwned?" API.
-- `404 "Not Found"` i.e. the e-mail address or alias has not been breached or [the e-mail address is not] listed in a Paste.
-- `429 "Too Many Requests"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the "Have I been pwned?" API has been exceeded.
-- `503 "Service Unavailable"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) continues to be exceed ed over a period of time.
+#### HTTP Status Codes 
 
-### API v3
 The following [HTTP Status Codes](https://haveibeenpwned.com/API/v3#ResponseCodes) of API v3 are supported:
 - `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
 - `403 "Forbidden"` i.e. no [user agent](https://haveibeenpwned.com/API/v3#UserAgent) header was specified in the request to the "Have I been pwned?" API.
 - `404 "Not Found"` i.e. the e-mail address or alias has not been breached or [the e-mail address is not] listed in a Paste.
 - `429 "Too Many Requests"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the "Have I been pwned?" API has been exceeded.
-
 
 ## Acceptable Use
 
