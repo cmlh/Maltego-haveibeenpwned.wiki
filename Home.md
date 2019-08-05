@@ -36,7 +36,7 @@ Further information from @troyhunt is published on his [Blog [Post]](https://www
 
 There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) for the API v3 endpoint.
 
-#### Pwned Passwords List v5
+#### Pwned Passwords List
 The latest `Version 5` of [Pwned Passwords List](https://haveibeenpwned.com/Passwords) is supported.
 
 ### HTTP Status Codes 
@@ -49,14 +49,14 @@ The following [HTTP Status Codes](https://haveibeenpwned.com/API/v3#ResponseCode
 
 ## Acceptable Use
 
-It is possible to violate the "_Querying the data for purposes that are intended to cause harm to the victims of data breaches_" of the [Acceptable Use](https://haveibeenpwned.com/API/v2#AcceptableUse) policy.
+It is possible to violate the "_Querying the data for purposes that are intended to cause harm to the victims of data breaches_" of the [Acceptable Use](https://haveibeenpwned.com/API/v3#AcceptableUse) policy.
 
 @troyhunt can be reached for clarification at https://www.troyhunt.com/contact/
 
 
 ### License
 
-The [Creative Commons Attribution 4.0 International License of haveibeenpwned](https://haveibeenpwned.com/API/v2#License) is supported.
+The [Creative Commons Attribution 4.0 International License of haveibeenpwned](https://haveibeenpwned.com/API/v3#License) is supported.
 
 # Maltego
 ## Installation
@@ -79,30 +79,24 @@ The Maltego Configuration Files are available on GitHub as [`Maltego-Configurati
 
 ### Entities
 #### Custom Entities
-The "_Link Analysis_" `cmlh.linkAnalysis` hidden entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v2#AllDataClasses) et al flags.
+The "_Link Analysis_" `cmlh.linkAnalysis` hidden entity is added to support the `Not Found`, `Verified Breach`, [DataClasses](https://haveibeenpwned.com/API/v3#AllDataClasses) et al flags.
 
 The "_Error_" `cmlh.error` hidden entity is added to support error messages from [@haveibeenpwned API](https://haveibeenpwned.com/API/).
 
-The "_Breach_" `haveibeenpwned.breach` entity is added to support the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) and the "Name" of the breach for ["Getting a single breached site"](https://haveibeenpwned.com/API/v2#SingleBreach).
-
-~The "_Password_" `haveibeenpwned.Password` entity is added to support the [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2#PwnedPasswords).~
-
+The "_Breach_" `haveibeenpwned.breach` entity is added to support ["Getting a single breached site"](https://haveibeenpwned.com/API/v3#SingleBreach).
 
 ### Transform Seed
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned`](https://cetas.paterva.com/TDS/runner/showseed/haveibeenpwned) and [`https://cetas.paterva.com/TDS/runner/showseed/HIBP`](https://cetas.paterva.com/TDS/runner/showseed/HIBP)
 
 ### Transforms
-All haveibeenpwned API v2 endpoints are supported that are applicable to Maltego Entities and include the following:
+All haveibeenpwned API v3 endpoints are supported that are applicable to Maltego Entities and include the following:
 
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
-1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
 1. From "_Breach_" `haveibeenpwned.breach` To "_Domain_" `maltego.Domain`
-1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
-1. From "_Breach_" `breach.Name` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
-1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
-1. ~From "_Password_" `haveibeenpwned.Password` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)~
+1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v3`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v3`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v3`](https://haveibeenpwned.com/API/v2#PastesForAccount)
+1. From "_Breach_" `breach.Name` [`Getting a single breached site v3`](https://haveibeenpwned.com/API/v2#SingleBreach)
+1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v3`](https://haveibeenpwned.com/API/v2#AllBreaches)
 1. ~From "_SHA-1 Hash_" `maltego.Hash` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)~
 
 ### Transform Set
@@ -134,7 +128,7 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 
 [`haveibeenpwned Pwned Websites`](https://haveibeenpwned.com/PwnedWebsites) are inserted into each "_Domain_" entity.
 
-[`haveibeenpwned Creative Commons Attribution 4.0 International License`](https://haveibeenpwned.com/API/v2#License) is inserted to each returned Maltego Entity.
+[`haveibeenpwned Creative Commons Attribution 4.0 International License`](https://haveibeenpwned.com/API/v3#License) is inserted to each returned Maltego Entity.
 
 ### Bookmarks
 
