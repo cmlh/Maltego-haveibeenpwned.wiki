@@ -2,84 +2,42 @@
 # "Have I Been Pwned?"
 ## Supported API Endpoints
 ### "Have I Been Pwned?"
-#### API v1
-
-##### Deprecated
-
-The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) is deprecated from 18 August 2019 as per ["Authentication and the Have I Been Pwned API" blog post](https://www.troyhunt.com/authentication-and-the-have-i-been-pwned-api/):
-
-#### API v2
-
-All haveibeenpwned API v2 endpoints are supported that integrate with [Maltego] entities and includes the following:
-
-1. ~[All breaches for an account i.e. e-mail address and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount), with and without the `truncateResponse` parameter.~
-
-1. [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches), with and without the `domain` parameter.
-
-1. [Getting a single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
-
-1. ~[Getting all pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).~
-
-1. [Getting all data classes](https://haveibeenpwned.com/API/v2#AllDataClasses)
-
-##### Rate Limit
-
-The [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the following of haveibeenpwned API v2 endpoints are supported:
-
-1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias.
-
-1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
-
-There is **no** rate limit to the [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches) ~and [v1](https://haveibeenpwned.com/API/v1)~ API endpoint.
-
-##### Deprecated
-
-The following of haveibeenpwned API v2 endpoints are deprecated from 18 August 2019 as per ["Authentication and the Have I Been Pwned API" blog post](https://www.troyhunt.com/authentication-and-the-have-i-been-pwned-api/):
-
-1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias.
-
-1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
 
 #### API v3
 
 All haveibeenpwned API v3 endpoints are supported that integrate with [Maltego] entities and includes the following:
 
-1. [All breaches for an account i.e. e-mail address and alias](https://haveibeenpwned.com/API/v2#BreachesForAccount), with and without the `truncateResponse` parameter.
+1. [All breaches for an account i.e. e-mail address and alias](https://haveibeenpwned.com/API/v3#BreachesForAccount), with and without the `truncateResponse` parameter.
 
-1. [Getting all breached sites in the system](https://haveibeenpwned.com/API/v2#AllBreaches), with and without the `domain` parameter.
+1. [Getting all breached sites in the system](https://haveibeenpwned.com/API/v3#AllBreaches), with and without the `domain` parameter.
 
-1. [Getting a single breached site](https://haveibeenpwned.com/API/v2#SingleBreach)
+1. [Getting a single breached site](https://haveibeenpwned.com/API/v3#SingleBreach)
 
-1. [Getting all pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).
+1. [Getting all pastes for an e-mail address](https://haveibeenpwned.com/API/v3#PastesForAccount).
 
-1. [Getting all data classes](https://haveibeenpwned.com/API/v2#AllDataClasses)
+1. [Getting all data classes](https://haveibeenpwned.com/API/v3#AllDataClasses)
 
 ##### Rate Limit
 
 The [rate limit](https://haveibeenpwned.com/API/v3#RateLimiting) of the following of haveibeenpwned API v3 endpoints are supported:
 
-1. [All breaches for an account](https://haveibeenpwned.com/API/v2#BreachesForAccount) i.e. e-mail address and alias.
+1. [All breaches for an account](https://haveibeenpwned.com/API/v3#BreachesForAccount) i.e. e-mail address and alias.
 
-1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount)
+1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v3#PastesForAccount)
 
-### "Pwned Passwords"
-#### ~API v1~
-~The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) was deprecated on **1 June 2018** as per [@cmlh comment to the Blog Post by @troyhunt]( https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/#comment-3886783676)~
-#### API v2
-The [Searching by Range v2](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v2 endpoint is supported.
+### Pwned Passwords
 
-~The [Searching by Password v2](https://web.archive.org/web/20180526073019/https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) was deprecated for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) on **1 June 2018** as per this [Blog Post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.~
 #### API v3
-The [Searching by Range v3](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v3 endpoint is supported.
+The [Searching by Range](https://haveibeenpwned.com/API/v3#SearchingPwnedPasswordsByRange) API endpoint is supported.
 
-
+Further information from @troyhunt is published on his [Blog [Post]](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.
 
 ##### Rate Limit
 
-~The [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) of Pwned Passwords v1 endpoints is supported.~
+There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) for the API v3 endpoint.
 
-There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) for the API v2 and [API] v3 endpoints.
-
+#### Pwned Passwords List v5
+The latest `Version 5` of [Pwned Passwords List](https://haveibeenpwned.com/Passwords) is supported.
 
 ## HTTP Status Code 
 ### API v1
