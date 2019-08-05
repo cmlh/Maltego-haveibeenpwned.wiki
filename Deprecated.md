@@ -4,6 +4,12 @@
 
 The [single API v1 endpoint](https://haveibeenpwned.com/API/v1) was deprecated from 18 August 2019 as per [@troyhunt "Authentication and the Have I Been Pwned API" blog post](https://www.troyhunt.com/authentication-and-the-have-i-been-pwned-api/).
 
+### HTTP Status Codes
+
+The following [HTTP Status Codes](https://haveibeenpwned.com/API/v1) of API v1 are deprecated:
+- `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
+- `404 "Not Found"` i.e. the e-mail address has not been breached.
+
 ## API v2
 
 All haveibeenpwned API v2 endpoints were deprecated from 18 August 2019 as per [@troyhunt "Authentication and the Have I Been Pwned API" blog post](https://www.troyhunt.com/authentication-and-the-have-i-been-pwned-api/) that integrate with [Maltego] entities and includes the following:
@@ -17,6 +23,16 @@ All haveibeenpwned API v2 endpoints were deprecated from 18 August 2019 as per [
 1. [Getting all pastes for an e-mail address](https://haveibeenpwned.com/API/v2#PastesForAccount).
 
 1. [Getting all data classes](https://haveibeenpwned.com/API/v2#AllDataClasses)
+
+### HTTP Status Codes
+
+The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCodes) of API v2 are deprecated:
+- `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
+- `403 "Forbidden"` i.e. no [user agent](https://haveibeenpwned.com/API/v2#UserAgent) header was specified in the request to the "Have I been pwned?" API.
+- `404 "Not Found"` i.e. the e-mail address or alias has not been breached or [the e-mail address is not] listed in a Paste.
+- `429 "Too Many Requests"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the "Have I been pwned?" API has been exceeded.
+- `503 "Service Unavailable"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) continues to be exceed ed over a period of time.
+
 
 # Pwned Passwords
 
