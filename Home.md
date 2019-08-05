@@ -39,7 +39,7 @@ There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-pa
 #### Pwned Passwords List v5
 The latest `Version 5` of [Pwned Passwords List](https://haveibeenpwned.com/Passwords) is supported.
 
-#### HTTP Status Codes 
+### HTTP Status Codes 
 
 The following [HTTP Status Codes](https://haveibeenpwned.com/API/v3#ResponseCodes) of API v3 are supported:
 - `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
