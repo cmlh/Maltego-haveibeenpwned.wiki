@@ -97,13 +97,12 @@ All haveibeenpwned API v3 endpoints are supported that are applicable to Maltego
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v3`](https://haveibeenpwned.com/API/v2#PastesForAccount)
 1. From "_Breach_" `breach.Name` [`Getting a single breached site v3`](https://haveibeenpwned.com/API/v2#SingleBreach)
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v3`](https://haveibeenpwned.com/API/v2#AllBreaches)
-1. ~From "_SHA-1 Hash_" `maltego.Hash` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)~
 
 ### Transform Set
-The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Pastes` Maltego Transforms of the [@haveibeenpwned API v2 endpoint](https://haveibeenpwned.com/API/v2). `Breached [E-mail] Account` of the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) (if imported) and [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2) endpoints.
+~The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the Maltego Transforms `Pastes` [@haveibeenpwned API v3 endpoint](https://haveibeenpwned.com/API/v3) and `Breached [E-mail] Account` of the [@haveibeenpwned API v3](https://haveibeenpwned.com/API/v2) endpoints.
 
 ### Machines
-There are two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress` and either `v1` or `v2` of the @haveibeenpwned API 
+There are two Maltego Machines labelled `haveibeenpwned v3` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress`. 
 
 ![Start a Maltego Machine](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Start_a_Machine.png)
 
@@ -166,38 +165,19 @@ _"[Int] e-mail addresses extracted by @haveibeenpwned for [String]"_
 ### "Have I Been Pwned?"
 The `haveibeenpwned` [Maltego Machines](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Maltego-Integration#maltego-machines) follow these approaches.
 
-The **recommended workflow** is [API v2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v2) rather than [API v1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1).
+#### API v3
 
-#### API v1
-1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the [`Breached Alias v1`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-
-#### API v2
-1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the [`Breached Alias v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Pastes v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached site v2 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_Alias_" `maltego.Alias` Maltego Entities and execute the [`Breached Alias v3`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Breached E-mail v3`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_E-mail Address_" `maltego.EmailAddress` Maltego Entities and execute the [`Pastes v3`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_Domain_" `maltego.Domain` Maltego Entities and execute the [`Getting all breached sites in the system v3`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+1. Select all "_Breach_" `haveibeenpwned.breach` Maltego Entities and execute the [`Getting a single breached site v3 `](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Select The _Red_, ~_Green_~ and _Yellow_  Bookmarks.
 
-The [`Convert Breach to Domain v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is already returned by the [`Getting all breached sites in the system v2`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
+The [`Convert Breach to Domain v3`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed above as the `Domain` is already returned by the [`Getting all breached sites in the system v3`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 
 ### "Pwned Passwords"
-
-For both API v1 and API v2 The [`hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform is not executed as the `Hash` is already returned by the [`[cleartext] password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) related Maltego Transform.
-
-The **recommended workflow** is [API v2](https://github.com/cmlh/Maltego-haveibeenpwned/wiki/Home/_edit#api-v2-1) rather than [API v1](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#api-v1-1).
-
-#### API v1
-1. ~Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v1 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
-1. ~Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v1 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
-#### API v2
-1. ~Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
-1. ~Select all "_Password_" `haveibeenpwned.Password` Maltego Entities and execute the [`v2 Is password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
-1. ~Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 Is hashed password pwned?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.~
-1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v2 What is the k-anonymity of SHA-1 Hash?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
-1. Click the ["_Ball size by Weight_"](https://www.paterva.com/web7/docs/userguides/user_guide.php#views)
-![Ball size by Weight](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-Ball_Size_by_Weight.png)  
+  
 #### API v3
 1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v3 What is the k-anonymity of SHA-1 Hash?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Click the ["_Ball size by Weight_"](https://www.paterva.com/web7/docs/userguides/user_guide.php#views)
