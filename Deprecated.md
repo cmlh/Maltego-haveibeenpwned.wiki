@@ -33,16 +33,41 @@ The following [HTTP Status Codes](https://haveibeenpwned.com/API/v2#ResponseCode
 - `429 "Too Many Requests"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) of the "Have I been pwned?" API has been exceeded.
 - `503 "Service Unavailable"` i.e. the [rate limit](https://haveibeenpwned.com/API/v2#RateLimiting) continues to be exceed ed over a period of time.
 
-
 # Pwned Passwords
 
 ## API v1
+
 The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://haveibeenpwned.com/API/v2#PwnedPasswords) was deprecated on 1 June 2018 as per [@cmlh comment to the Blog Post by @troyhunt]( https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/#comment-3886783676)
 
 ## API v2
+
 The [Searching by Password v2](https://web.archive.org/web/20180526073019/https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) was deprecated for [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) on 1 June 2018 as per this [Blog Post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.
 
 ## Pwned Passwords List
+
 `Version 1` through `Version 4` of [Pwned Passwords List](https://haveibeenpwned.com/Passwords) have been deprecated.
 
+# Maltego
 
+## Transforms
+
+The following haveibeenpwned API v1 and [API] v2 endpoints that are applicable to Maltego Entities are deprecated and include the following:
+
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
+1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v1`](https://haveibeenpwned.com/API/v1)
+1. From "_Breach_" `haveibeenpwned.breach` To "_Domain_" `maltego.Domain`
+1. From "_Alias_" `maltego.Alias` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Breaches for Account v2`](https://haveibeenpwned.com/API/v2#BreachesForAccount)
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Pastes v2`](https://haveibeenpwned.com/API/v2#PastesForAccount)
+1. From "_Breach_" `breach.Name` [`Getting a single breached site v2`](https://haveibeenpwned.com/API/v2#SingleBreach)
+1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v2`](https://haveibeenpwned.com/API/v2#AllBreaches)
+1. From "_Password_" `haveibeenpwned.Password` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)
+1. From "_SHA-1 Hash_" `maltego.Hash` To [`Pwned Passwords`](https://haveibeenpwned.com/API/v2#PwnedPasswords)
+
+## Transform Set
+
+The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the `Pastes` Maltego Transforms of the [@haveibeenpwned API v2 endpoint](https://haveibeenpwned.com/API/v2). `Breached [E-mail] Account` of the [@haveibeenpwned API v1](https://haveibeenpwned.com/API/v1) (if imported) and [@haveibeenpwned API v2](https://haveibeenpwned.com/API/v2) endpoints.
+
+## Machines
+
+The two Maltego Machines labelled `haveibeenpwned` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress` and either `v1` or `v2` of the @haveibeenpwned API are deprecated.
