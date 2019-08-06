@@ -27,7 +27,7 @@ The [rate limit](https://haveibeenpwned.com/API/v3#RateLimiting) of the followin
 
 ### Pwned Passwords
 
-#### API v3
+#### API v2
 The [Searching by Range](https://haveibeenpwned.com/API/v3#SearchingPwnedPasswordsByRange) API endpoint is supported.
 
 Further information from @troyhunt is published on his [Blog [Post]](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.
@@ -178,7 +178,7 @@ The [`Convert Breach to Domain v3`](https://github.com/cmlh/Maltego-haveibeenpwn
 
 ### "Pwned Passwords"
   
-#### API v3
+#### API v2
 1. Select all "_Hash_" `maltego.Hash` Maltego Entities and execute the [`v3 What is the k-anonymity of SHA-1 Hash?`](https://github.com/cmlh/Maltego-haveibeenpwned/wiki#transforms) Maltego Transform.
 1. Click the ["_Ball size by Weight_"](https://www.paterva.com/web7/docs/userguides/user_guide.php#views)
 ![Ball size by Weight](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-Ball_Size_by_Weight.png) 
