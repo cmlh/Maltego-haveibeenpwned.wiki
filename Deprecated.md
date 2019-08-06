@@ -16,7 +16,7 @@ The [single API v1 endpoint](https://web.archive.org/web/20180217182214/https://
 
 ## API v2
 
-The [Searching by Password](https://web.archive.org/web/20180526073019/https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) API v2 endpoint was deprecated for the [Searching by Range](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) API v2 endpoint on 1 June 2018 as per this [Blog Post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) by @troyhunt.
+The [Searching by Password API v2 endpoint](https://web.archive.org/web/20180526073019/https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByPassword) was deprecated for the [Searching by Range API v2 endpoint](https://haveibeenpwned.com/API/v2#SearchingPwnedPasswordsByRange) on 1 June 2018 as per this [blog post](https://www.troyhunt.com/enhancing-pwned-passwords-privacy-by-exclusively-supporting-anonymity/) and [prior Tweet](https://twitter.com/troyhunt/status/969009101232472064) from @troyhunt.
 
 ## Pwned Passwords List
 
