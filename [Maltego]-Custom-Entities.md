@@ -9,7 +9,7 @@ The `haveibeenwpwned.Breach` entity represents the ["_name of a breached site_"]
 
 | Display Name  | Short Description | Unique type name | Inheritance | Icons |
 | --- | --- | --- | --- | --- |
-| _Breach_ | _Breached Site_ | `hibp.v2.breach` | `maltego.Domain` | `Technology` -> `Organization` |
+| _Breach_ | _Breached Site_ | `hibp.v2.breach` |  | `cmlh` -> `Have I Been Pwned?` |
 
 | Category |
 | --- |
