@@ -43,8 +43,8 @@ The latest `Version 5` of [Pwned Passwords List](https://haveibeenpwned.com/Pass
 
 The following [HTTP Status Codes](https://haveibeenpwned.com/API/v3#ResponseCodes) of API v3 are supported:
 
-- `401 "Unauthorized"` i.e. [the API key provided was not valid](https://haveibeenpwned.com/API/v3#Authorisation)
 - `400 "Bad Request"` i.e. the e-mail address does not conform to RFC 822.
+- `401 "Unauthorized"` i.e. [the API key provided was not valid](https://haveibeenpwned.com/API/v3#Authorisation)
 - `403 "Forbidden"` i.e. [no user agent has been specified in the request](https://haveibeenpwned.com/API/v3#UserAgent).
 - `404 "Not Found"` i.e. the e-mail address or alias has not been breached or [the e-mail address is not] listed in a Paste.
 - `429 "Too Many Requests"` i.e. [the rate limit has been exceeded](https://haveibeenpwned.com/API/v3#RateLimiting)
