@@ -37,7 +37,7 @@ Further information from @troyhunt is published on his [Blog [Post]](https://www
 There is **no** [rate limit](https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/) for the API v3 endpoint.
 
 #### Pwned Passwords List
-The latest `Version 5` of [Pwned Passwords List](https://haveibeenpwned.com/Passwords) is supported.
+The latest `Version 8` of [Pwned Passwords List](https://haveibeenpwned.com/Passwords) is supported.
 
 ### HTTP Status Codes 
 
