@@ -21,6 +21,8 @@ All haveibeenpwned API v3 endpoints are supported that integrate with [Maltego] 
 
 1. [Getting all breached email addresses for a domain](https://haveibeenpwned.com/API/v3#BreachesForDomain)
 
+1. [Getting the most recently added breach](https://haveibeenpwned.com/API/v3#MostRecentBreach)
+
 ##### Rate Limit
 
 The [rate limit](https://haveibeenpwned.com/API/v3#RateLimiting) of the following of haveibeenpwned API v3 endpoints are supported:
