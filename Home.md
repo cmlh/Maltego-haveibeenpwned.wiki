@@ -33,9 +33,17 @@ The [rate limit](https://haveibeenpwned.com/API/v3#RateLimiting) of the followin
 
 ##### Domain Search
 
+The Domain Search Transforms require a @HaveIBeenPwned [API Key](https://haveibeenpwned.com/API/Key):
+
 1. [Getting all subscribed domains](https://haveibeenpwned.com/API/v3#SubscribedDomains)
 
 1. [Getting all breached email addresses for a domain](https://haveibeenpwned.com/API/v3#BreachesForDomain)
+
+##### Stealer Logs
+
+The Stealer Log Transforms require a @HaveIBeenPwned ["Pwned 5" API Key](https://haveibeenpwned.com/API/Key):
+
+1. TBC
 
 ### Pwned Passwords
 
