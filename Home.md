@@ -17,6 +17,10 @@ All haveibeenpwned API v3 endpoints are supported that integrate with [Maltego] 
 
 1. [Getting all data classes](https://haveibeenpwned.com/API/v3#AllDataClasses)
 
+1. [Getting all subscribed domains](https://haveibeenpwned.com/API/v3#SubscribedDomains)
+
+1. [Getting all breached email addresses for a domain](https://haveibeenpwned.com/API/v3#BreachesForDomain)
+
 ##### Rate Limit
 
 The [rate limit](https://haveibeenpwned.com/API/v3#RateLimiting) of the following of haveibeenpwned API v3 endpoints are supported:
@@ -24,6 +28,12 @@ The [rate limit](https://haveibeenpwned.com/API/v3#RateLimiting) of the followin
 1. [All breaches for an account](https://haveibeenpwned.com/API/v3#BreachesForAccount) i.e. e-mail address and alias.
 
 1. [All pastes for an e-mail address](https://haveibeenpwned.com/API/v3#PastesForAccount)
+
+##### Domain Search
+
+1. [Getting all subscribed domains](https://haveibeenpwned.com/API/v3#SubscribedDomains)
+
+1. [Getting all breached email addresses for a domain](https://haveibeenpwned.com/API/v3#BreachesForDomain)
 
 ### Pwned Passwords
 
