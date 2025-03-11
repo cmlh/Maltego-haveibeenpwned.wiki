@@ -43,7 +43,11 @@ The Domain Search Transforms require a @HaveIBeenPwned [API Key](https://haveibe
 
 The Stealer Log Transforms require a @HaveIBeenPwned ["Pwned 5" API Key](https://haveibeenpwned.com/API/Key):
 
-1. TBC
+1. [Get stealer log email addresses for a domain](https://haveibeenpwned.com/API/v3#StealerLogsForEmail)
+
+1. [Get stealer log domains for email address](https://haveibeenpwned.com/API/v3#StealerLogsForWebsiteDomain)
+
+1. [Get all stealer log email aliases for domain](https://haveibeenpwned.com/API/v3#StealerLogsForEmailDomain) 
 
 ### Pwned Passwords
 
@@ -122,9 +126,13 @@ All haveibeenpwned API v3 endpoints are supported that are applicable to Maltego
 1. From "_Domain_" `maltego.Domain` To [`Getting all breached sites in the system v3`](https://haveibeenpwned.com/API/v2#AllBreaches)
 
 ### Transform Set
-~The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the Maltego Transforms `Pastes` [@haveibeenpwned API v3 endpoint](https://haveibeenpwned.com/API/v3) and `Breached [E-mail] Account` of the [@haveibeenpwned API v3](https://haveibeenpwned.com/API/v2) endpoints.
+
+~The Maltego Transforms for haveibeenpwned belong to the `Breached` Transform Set which features concurrent execution of the Maltego Transforms `Pastes` [@haveibeenpwned API v3 endpoint](https://haveibeenpwned.com/API/v3) and `Breached [E-mail] Account` of the [@haveibeenpwned API v3](https://haveibeenpwned.com/API/v2) endpoints.~
+
+The Maltego Transforms for "Stealer Logs" belong to the Transform Set
 
 ### Machines
+
 There are two Maltego Machines labelled `haveibeenpwned v3` and the difference is their Maltego Input Entity i.e. "_Alias_" `maltego.Alias` and "_E-mail Address_" `maltego.EmailAddress`. 
 
 ![Start a Maltego Machine](https://raw.githubusercontent.com/cmlh/Maltego-haveibeenpwned/gh-pages/images/m4-haveibeenpwned-Start_a_Machine.png)
